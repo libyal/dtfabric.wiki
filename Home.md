@@ -1,3 +1,5 @@
+dtfabric is a project to manage data types and structures, as used in the
+libyal projects.
 
 ### Project status
 
