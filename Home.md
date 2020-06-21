@@ -1,4 +1,4 @@
-dtFabric is a project to manage data types and structures, as used in the libyal projects.
+dtFabric is a project to manage data types and structures.
 
 For more information see:
 
